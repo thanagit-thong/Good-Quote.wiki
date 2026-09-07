@@ -23,7 +23,7 @@ The biggest obstacle to achieving any goal is rarely the difficulty of the task 
 
 ------------------
 
-###“Give me a place to stand, and I shall move the Earth." <BR>
+### “Give me a place to stand, and I shall move the Earth." <BR>
 — _*Archimedes*_ <BR>
 the ancient Greek mathematician, physicist, and engineer.<BR>
 
