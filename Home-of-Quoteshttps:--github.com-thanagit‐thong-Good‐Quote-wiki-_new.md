@@ -9,7 +9,7 @@ Good Quote can be a wake up call, life saver, reminder, time stopper, or acceler
 
 ## 🌟 Quote of the Day
 
-> *"The secret of getting ahead is getting started."*<BR>
+### > *"The secret of getting ahead is getting started."*<BR>
 > — _Mark Twain_
 
 
