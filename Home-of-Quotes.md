@@ -18,7 +18,9 @@ Good Quote can be a wake up call, life saver, reminder, time stopper, or acceler
 > *"The secret of getting ahead is getting started."*<BR>
 > — _*Mark Twain*_
 <BR>
+
 ------------------
+
 > “Give me a place to stand, and I shall move the Earth." 
 > — _*Archimedes*_ 
 > the ancient Greek mathematician, physicist, and engineer.
