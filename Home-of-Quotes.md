@@ -18,11 +18,13 @@ Good Quote can be a wake up call, life saver, reminder, time stopper, or acceler
 > *"The secret of getting ahead is getting started."*<BR>
 > — _*Mark Twain*_
 <BR>
+The Meaning:
+The biggest obstacle to achieving any goal is rarely the difficulty of the task itself—it is the mental friction of taking the very first step.Mental Inertia: When we look at a massive project, our brains focus on the overwhelming amount of work required. This leads to anxiety and procrastination.The Solution: By focusing only on getting started, you break that initial friction. Once you take action, momentum takes over, and continuing becomes much easier.
 
 ------------------
 
-> “Give me a place to stand, and I shall move the Earth." 
-> — _*Archimedes*_ 
+> “Give me a place to stand, and I shall move the Earth." <BR>
+> — _*Archimedes*_ <BR>
 > the ancient Greek mathematician, physicist, and engineer.
 <BR>
 The Metaphorical Meaning: 
