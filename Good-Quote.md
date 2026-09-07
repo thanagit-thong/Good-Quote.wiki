@@ -1,6 +1,0 @@
-Good Quote can be a wake up call, life saver, reminder, time stopper, or accelerator.
-If you find any great one, share it with everyone of us with Pull Request.
-I will read all of them, and assure that I won't miss to give you big THANKS for all quote you distribute :)
-
-* WORK
-* LIFE
